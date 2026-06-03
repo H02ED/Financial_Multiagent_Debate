@@ -1,0 +1,17 @@
+# LangChain + Groq (free tier)
+langchain-groq>=0.2.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
+groq>=0.9.0
+
+# UI
+streamlit>=1.35.0
+
+# Data fetching
+requests>=2.31.0
+
+# Env vars
+python-dotenv>=1.0.0
+
+# Optional: SQLite persistence
+# langgraph-checkpoint-sqlite>=0.1.0
